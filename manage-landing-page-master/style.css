@@ -1,0 +1,231 @@
+header {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2%;
+}
+body{
+    background-image: url(./images/bg-tablet-pattern.svg),url(./images/bg-tablet-pattern.svg);
+    background-repeat: no-repeat, no-repeat;
+    background-position: 90% -20% , -38% 65%;
+    background-size: 800px, 600px;
+}
+
+
+nav ul{
+    list-style-type: none;
+}
+.links {
+  text-decoration: none;
+  justify-content: space-between;
+  display: flex;
+}
+nav a:hover{
+    color: hsl(240, 1%, 43%);
+}
+.top-btn {
+  color: hsl(0, 0%, 98%);
+  background-color: hsl(12, 88%, 59%);
+  border: none;
+  border-radius: 20px;
+  margin-right: 10%;
+  width: 150px;
+  height: 40px;
+  display: block;
+}
+
+.top-part h1 {
+  color: hsl(228, 39%, 23%);
+  font-size: 80px;
+  font-weight: 15px;
+}
+.top-part p {
+  color: hsl(233, 12%, 13%);
+  font-size: x-large;
+}
+.middle-btn {
+  color: hsl(0, 0%, 98%);
+  background-color: hsl(12, 88%, 59%);
+  border: none;
+  border-radius: 20px;
+  width: 150px;
+  height: 40px;
+  display: block;
+}
+.graphs img{
+    display: block;
+    margin-left: 900px;
+    margin-top: -450px;
+}
+.different {
+  margin-top: 5%;
+}
+.different h1 {
+  color: hsl(228, 39%, 23%);
+  font-size: 40px;
+}
+.different p {
+  color: hsl(233, 12%, 13%);
+  font-size: x-large;
+}
+.middle-right {
+  margin-top: -16%;
+  align-items: center;
+  margin-left: 50%;
+}
+
+.num-text{
+    display: flex;
+    gap: 1.5rem;
+
+}
+
+.num-text button{
+    width: 50px;
+    height: 25px;
+    border-radius: 15px;
+    background-color: hsl(12, 88%, 59%);
+    border: none;
+    color: white;
+    margin-top: 30%;
+} 
+
+.said {
+  text-align: center;
+  color: hsl(228, 39%, 23%);
+}
+.cards {
+  justify-content: space-between;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  column-gap: 60px;
+  margin-left: 50px;
+}
+.card1 {
+  display: block;
+  background-color: rgb(230, 229, 229);
+  width: 500px;
+  height: 200px;
+  margin-top: 70px;
+  padding-left: 20px;
+}
+
+.card2 {
+  display: block;
+  background-color:  rgb(230, 229, 229);
+  width: 500px;
+  height: 200px;
+  margin-top: 70px;
+  padding-left: 20px;
+}
+
+.card3 {
+  display: block;
+  background-color:  rgb(230, 229, 229);
+  width: 500px;
+  height: 200px;
+  margin-top: 70px;
+  padding-left: 20px;
+}
+
+.card4 {
+  display: block;
+  background-color:  rgb(230, 229, 229);
+  width: 500px;
+  height: 200px;
+  margin-top: 70px;
+  padding-left: 20px;
+}
+#pictures {
+  margin-top: -50px;
+  margin-left: 150px;
+}
+.secondlast-btn {
+  color: hsl(0, 0%, 98%);
+  background-color: hsl(12, 88%, 59%);
+  border: none;
+  border-radius: 20px;
+  margin-right: 10%;
+  width: 150px;
+  height: 40px;
+  display: block;
+  margin-left: 720px;
+}
+.simplify{
+    background-color: hsl(12, 88%, 59%); 
+    background-image: url(./images/bg-simplify-section-desktop.svg);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    display: flex;
+    justify-content: space-between;
+    height: 200px ;
+    margin-top: 5%;
+}
+.simplify h2{
+ margin: 60px;
+ font-size: 50px;
+ color:hsl(0, 0%, 98%); ;
+}
+.last-btn{
+     color:hsl(12, 88%, 59%); 
+  background-color: hsl(0, 0%, 98%);
+  border: none;
+  border-radius: 20px;
+  margin-right: 10%;
+  width: 150px;
+  height: 40px;
+  display: block;
+  margin: 80px;
+}
+.footer{
+    background-color:hsl(233, 12%, 13%) ;
+    display: flex;
+    justify-content: space-between;
+    height: 200px ;
+}
+#bottom-logo{
+    margin-top: 30px;
+    margin-left: 80px;
+}
+#icons{
+     margin-top: 30px;
+    margin-left: 80px;
+}
+#iconss:hover{
+  filter: invert(48%) sepia(79%) saturate(2476%) hue-rotate(340deg) brightness(98%) contrast(91%);
+}
+    
+.bottom-link{
+    margin-top:30px ;
+}
+#browsers{
+    text-decoration: none;
+    color: hsl(0, 0%, 98%);
+}
+#browsers:hover{
+    color: hsl(12, 88%, 59%);
+}
+#updates-btn{
+    margin-top: 30px;
+    border: none;
+    width: 180px;
+    height: 35px;
+    border-radius: 50px;
+    background-color:  hsl(0, 0%, 98%);
+    color:hsl(233, 12%, 13%) ;
+
+}
+#go-btn{
+    border: none;
+     width: 70px;
+    height: 35px;
+    border-radius: 50px;
+     background-color: hsl(12, 88%, 59%); 
+     color: hsl(0, 0%, 98%);
+}
+#copyright{
+    margin-top: 60px;
+    color: white;
+    margin-right: 150px;
+}
+
