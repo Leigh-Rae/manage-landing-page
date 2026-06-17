@@ -8,6 +8,7 @@ body{
     background-repeat: no-repeat, no-repeat;
     background-position: 90% -20% , -38% 65%;
     background-size: 800px, 600px;
+    font-family: "Be Vietnam Pro", sans-serif;
 }
 
 
@@ -99,6 +100,10 @@ nav a:hover{
   grid-template-columns: repeat(4, 1fr);
   column-gap: 60px;
   margin-left: 50px;
+}
+.card1 h3, .card2 h3, .card3 h3, .card4 h3{
+  text-align: center;
+  margin-left: -55px;
 }
 .card1 {
   display: block;
